@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(mkdir:*)",
+      "Bash(gemini --help:*)",
+      "Bash(node check_timer.js:*)",
+      "Bash(gemini --yolo -o stream-json \"You are building a high-end procedural Earth-like planet simulation using Three.js. This is the initial base project scaffold.\n\n## YOUR TASK\nBuild a COMPLETE, working 3D procedural planet simulation from scratch. Everything must work with ''npm run dev'' on port 5174.\n\n## REQUIRED DELIVERABLES\n\n### 1. Project Setup\n- Initialize npm project with Vite as dev server\n- Install Three.js and any needed dependencies \\(simplex-noise, etc.\\)\n- Configure dev server to run on port 5174\n- Create proper project structure \\(src/, shaders/, etc.\\)\n\n### 2. Planet Core \\(ALL REQUIRED\\)\n- Spherical planet with vertex-displaced terrain using layered noise \\(FBM\\)\n- Multiple biomes based on latitude/elevation: beaches, grasslands, deserts, snow-capped mountains\n- Polar ice caps at high latitudes\n- Realistic ocean with:\n  - Animated waves/ripples\n  - Transparency and depth attenuation\n  - Specular highlights\n  - Natural shoreline transitions\n\n### 3. Atmosphere & Effects \\(ALL REQUIRED\\)\n- Atmospheric scattering \\(limb glow from orbit, sky color from surface\\)\n- Moving, soft cloud layer above terrain\n- Beautiful aurora borealis at polar regions \\(night side\\)\n- Day/night cycle with proper lighting\n- Detailed starfield visible at night\n- A detailed procedural moon with visible surface features\n- 2-3 other planets visible in the distance\n\n### 4. Player Controls \\(ALL REQUIRED\\)\n- Orbit controls for overview \\(drag rotate, scroll zoom\\)\n- Player mode for walking on surface:\n  - WASD movement conforming to terrain/curvature\n  - Mouse look \\(first-person\\)\n  - Space to jump\n  - Shift for jetpack/lift\n  - Proper gravity and grounding\n  - Human-scale feel \\(trees feel tree-sized, planet feels large\\)\n- Toggle between orbit and player mode \\(press P key\\)\n\n### 5. Visual Quality\n- Directional sunlight with shadows\n- All effects visible from both orbit and surface views\n- Cohesive, beautiful aesthetic - this is a AAA game slice, not a demo\n\n## TECHNICAL REQUIREMENTS\n- Use Vite dev server on port 5174\n- Modular code structure\n- Good performance \\(~60fps target\\)\n- Use shaders where appropriate for effects\n\n## WHEN COMPLETE\n1. Write a summary of what you built to: agent_runs/dev_iter1_base/summary.md\n2. Create done marker: agent_runs/dev_iter1_base/DONE.json with {\"\"status\"\": \"\"ok\"\", \"\"run_id\"\": \"\"dev_iter1_base\"\"}\n3. Print: AGENT_COMPLETE:dev_iter1_base\n\nBuild everything now. Make it beautiful.\")",
+      "Bash(tee:*)",
+      "Bash(env)",
+      "Bash(cd:*)",
+      "Bash(node:*)",
+      "Bash(lsof:*)",
+      "Bash(ss:*)",
+      "Bash(curl:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
